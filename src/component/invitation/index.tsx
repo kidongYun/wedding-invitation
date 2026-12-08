@@ -25,7 +25,11 @@ const Family = ({
     <div className="name">
       {names && (
         <>
-          {names}의 {relation}&nbsp;&nbsp;
+          {names}
+          <span className="relation">
+            의 <span className="relation-name">{relation}</span>
+          </span>
+          &nbsp;&nbsp;
         </>
       )}
       {name}
