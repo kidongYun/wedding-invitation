@@ -17,8 +17,8 @@
     .chevron {
       width: 0.45rem;
       height: 0.45rem;
-      border-right: 1px solid #888888;
-      border-bottom: 1px solid #888888;
+      border-right: 1px solid var(--muted-color);
+      border-bottom: 1px solid var(--muted-color);
       transform: rotate(45deg);
     }
   }
@@ -44,7 +44,7 @@
     .relation {
       display: inline-block;
       min-width: 5.5rem;
-      color: #999999;
+      color: var(--muted-color);
     }
     .account {
       margin-top: 0.3rem;
@@ -65,7 +65,7 @@
       svg {
         width: 0.9rem;
         height: 0.9rem;
-        fill: #666666;
+        fill: var(--alt-color);
       }
     }
     .button {

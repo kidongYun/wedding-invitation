@@ -12,16 +12,17 @@
 @use "./component/ending";
 
 :root {
-  --theme-color: #f08a8a;
-  --theme-bg-color: #f6f5f2;
-  --alt-color: #555555;
-  --alt-bg-color: #f9f9f9;
-  --dark-color: #333333;
-  --dark-grey-color: #d2d2d2;
-  --light-grey-color: #eaeaea;
-  --light-color: #ffffff;
-  --white-color: #ffffff;
+  --theme-color: #b5653a;
+  --theme-bg-color: #ede4d8;
+  --alt-color: #6b584a;
+  --alt-bg-color: #f5eee3;
+  --dark-color: #43362e;
+  --dark-grey-color: #d9c9b5;
+  --light-grey-color: #ebe0d1;
+  --light-color: #fcf8f2;
+  --white-color: #fcf8f2;
   --red-color: #ff0000;
+  --muted-color: #a08f80;
 
   font-family: "SUITE Variable", "Apple SD Gothic Neo", sans-serif;
   font-size: 17px;
@@ -139,7 +140,7 @@ body {
     margin-bottom: 2.5rem;
     font-size: 0.65rem;
     letter-spacing: -0.05em;
-    color: #aaaaaa;
+    color: #bfa58c;
   }
 
   h2.title {

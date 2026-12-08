@@ -6,7 +6,7 @@
   .month-name {
     font-size: 0.8rem;
     letter-spacing: 0.1em;
-    color: #999999;
+    color: var(--muted-color);
   }
 
   .calendar-wrapper {
@@ -26,7 +26,7 @@
         aspect-ratio: auto;
         padding: 0.5rem 0;
         > span {
-          color: #999999;
+          color: var(--muted-color);
         }
       }
 
@@ -74,7 +74,7 @@
 
       .unit {
         font-size: 0.8rem;
-        color: #999999;
+        color: var(--muted-color);
       }
       .count {
         padding: 0.6rem 0;
