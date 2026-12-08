@@ -13,7 +13,7 @@
       position: relative;
       z-index: 3;
       font-size: 0.93rem;
-      color: #999999;
+      color: var(--muted-color);
     }
     .tel {
       position: relative;
@@ -28,7 +28,7 @@
       svg {
         width: 0.8rem;
         height: 0.8rem;
-        fill: #666666;
+        fill: var(--alt-color);
       }
     }
   }
@@ -130,7 +130,7 @@
       .transportation-icon {
         width: 1.3rem;
         height: 1.3rem;
-        fill: #888888;
+        fill: var(--muted-color);
       }
     }
 
