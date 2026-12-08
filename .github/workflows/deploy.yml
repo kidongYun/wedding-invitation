@@ -40,8 +40,8 @@ jobs:
         env:
           VITE_NAVER_MAP_CLIENT_ID: ${{ secrets.VITE_NAVER_MAP_CLIENT_ID }}
           VITE_KAKAO_SDK_JS_KEY: ${{ secrets.VITE_KAKAO_SDK_JS_KEY }}
-          VITE_GROOM_PHONE: ${{ secrets.VITE_GROOM_PHONE }}
-          VITE_BRIDE_PHONE: ${{ secrets.VITE_BRIDE_PHONE }}
+          VITE_GROOM_PHONE: ${{ secrets.GROOM_PHONE }}
+          VITE_BRIDE_PHONE: ${{ secrets.BRIDE_PHONE }}
 
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && !github.event.repository.private
