@@ -1,5 +1,4 @@
 import "./App.scss"
-import { BGEffect } from "./component/bgEffect"
 import { Cover } from "./component/cover"
 import { Invitation } from "./component/invitation"
 import { Calendar } from "./component/calendar"
@@ -19,8 +18,6 @@ import { ShareButton } from "./component/shareButton"
 function App() {
   return (
     <div className="background">
-      {/* 벚꽃잎이 내리는 배경 효과 */}
-      <BGEffect />
       <div className="card-view">
         <Cover />
         <Invitation />
