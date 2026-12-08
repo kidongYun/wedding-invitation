@@ -1,4 +1,10 @@
 import { useEffect, useState } from "react"
+import { BRIDE_INFO, GROOM_INFO } from "../../const"
+
+// 등록된 계좌가 없으면 계좌 섹션이 없으므로 메뉴에서도 제외합니다.
+const HAS_ACCOUNT = [...GROOM_INFO, ...BRIDE_INFO].some(
+  ({ account }) => !!account,
+)
 
 const MENUS = [
   ["main", "메인"],
@@ -10,7 +16,7 @@ const MENUS = [
   ["account", "마음 전하기"],
   ["ending", "마지막 인사"],
   ["share", "공유"],
-]
+].filter(([id]) => id !== "account" || HAS_ACCOUNT)
 
 /**
  * 스크롤하면 상단에 나타나는 바로가기 메뉴입니다.

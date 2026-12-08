@@ -137,6 +137,14 @@ const NaverMap = () => {
         {/* 네이버 지도 연동 */}
         <button
           onClick={() => {
+            // 장소 ID가 없으면 이름 검색 결과로 연결합니다.
+            if (!NMAP_PLACE_ID) {
+              window.open(
+                `https://map.naver.com/p/search/${encodeURIComponent(LOCATION)}`,
+                "_blank",
+              )
+              return
+            }
             switch (checkDevice()) {
               case "ios":
               case "android":
