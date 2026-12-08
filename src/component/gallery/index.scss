@@ -9,6 +9,9 @@
     gap: 0.5rem;
     padding: 0 11%;
     overflow-x: auto;
+    overflow-y: hidden;
+    // 세로 방향으로 슬라이더가 딸려오지 않도록 좌우 스크롤만 허용
+    overscroll-behavior: contain auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
 
