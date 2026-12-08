@@ -53,7 +53,11 @@ export const Location = () => {
           <div className="heading">대중교통</div>
           <div />
           <div className="content">
-            지하철 9호선 <b>국회의사당역</b> 하차 후 도보
+            지하철 9호선 <b>국회의사당역</b> 하차
+          </div>
+          <div />
+          <div className="content">
+            <b>6번 출구</b>로 나오셔서 도보 이동
           </div>
         </div>
 
