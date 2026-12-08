@@ -43,8 +43,6 @@ The project follows a component-based architecture where sections of the invitat
 The project uses the following environment variables (defined in `.env`):
 - `VITE_NAVER_MAP_CLIENT_ID`: Client ID for Naver Maps.
 - `VITE_KAKAO_SDK_JS_KEY`: JavaScript key for Kakao SDK.
-- `VITE_SERVER_URL`: URL for the guestbook/attendance backend.
-- `VITE_STATIC_ONLY`: Set to `true` to disable backend-dependent features (Guestbook, Attendance).
 
 ---
 

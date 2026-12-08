@@ -1,9 +1,7 @@
 import { BRIDE_INFO, GROOM_INFO, MEAL_INFO } from "../../const"
-import { STATIC_ONLY } from "../../env"
 import { Accordion } from "../accordion"
 import { Button } from "../button"
 import { LazyDiv } from "../lazyDiv"
-import { AttendanceInfo } from "./attendance"
 
 const SIDES = [
   { title: "신랑측", people: GROOM_INFO },
@@ -72,7 +70,7 @@ export const Information2 = () => (
 )
 
 /**
- * 정보 안내(식사, 축의금, 참석의사)를 통합하여 표시하는 컴포넌트입니다.
+ * 정보 안내(축의금, 식사)를 통합하여 표시하는 컴포넌트입니다.
  *
  * @returns {JSX.Element} 정보 안내 섹션
  */
@@ -87,11 +85,9 @@ export const Information = () => {
           <Information2 />
         </LazyDiv>
       )}
-      {(hasMeal || !STATIC_ONLY) && (
+      {hasMeal && (
         <LazyDiv className="card section information">
-          {hasMeal && <Information1 />}
-          {/* 정적 모드일 경우 참석 의사 전달 기능을 제외합니다. */}
-          {!STATIC_ONLY && <AttendanceInfo />}
+          <Information1 />
         </LazyDiv>
       )}
     </>
