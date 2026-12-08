@@ -1,0 +1,13 @@
+.bg-effect {
+  @media print {
+    display: none;
+  }
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 4;
+  // 꽃잎이 버튼, 지도, 사진 터치를 가로막지 않도록 합니다.
+  pointer-events: none;
+}
