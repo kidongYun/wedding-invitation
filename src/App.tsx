@@ -9,7 +9,6 @@ import { Contact } from "./component/contact"
 import { Information } from "./component/information"
 import { Ending } from "./component/ending"
 import { ShareButton } from "./component/shareButton"
-import { NavBar } from "./component/navBar"
 
 /**
  * 메인 애플리케이션 컴포넌트입니다.
@@ -22,8 +21,6 @@ function App() {
     <div className="background">
       {/* 벚꽃잎이 내리는 배경 효과 */}
       <BGEffect />
-      {/* 상단 바로가기 메뉴 */}
-      <NavBar />
       <div className="card-view">
         <Cover />
         <Invitation />
