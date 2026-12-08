@@ -1,4 +1,5 @@
 import { Map } from "./map"
+import { Navigation } from "./navigation"
 import CarIcon from "../../icons/car-icon.svg?react"
 import BusIcon from "../../icons/bus-icon.svg?react"
 import { LazyDiv } from "../lazyDiv"
@@ -39,6 +40,7 @@ export const Location = () => {
           )}
         </div>
         <Map />
+        <Navigation />
       </LazyDiv>
 
       {/* 대중교통 및 자가용 안내 섹션 */}
