@@ -14,12 +14,12 @@ export { dayjs }
  * 예식 일시 설정
  * Asia/Seoul 타임존 기준으로 설정합니다.
  */
-export const WEDDING_DATE = dayjs.tz("2027-04-17 13:00", "Asia/Seoul")
+export const WEDDING_DATE = dayjs.tz("2027-04-17 11:00", "Asia/Seoul")
 
 /**
  * 예식 일시 포맷
  * 분이 0이면 분을 생략하고, 그 외에는 표시합니다.
- * 예: 2027년 4월 17일 토요일 오후 1시
+ * 예: 2027년 4월 17일 토요일 오전 11시
  */
 export const WEDDING_DATE_FORMAT = `YYYY년 MMMM D일 dddd A h시${WEDDING_DATE.minute() === 0 ? "" : " m분"}`
 
