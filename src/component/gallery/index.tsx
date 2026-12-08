@@ -45,7 +45,12 @@ export const Gallery = () => {
                 modalState[1](true)
               }}
             >
-              <img src={image} alt={`웨딩 사진 ${idx + 1}`} draggable={false} />
+              <img
+                src={image}
+                alt={`웨딩 사진 ${idx + 1}`}
+                draggable={false}
+                loading="lazy"
+              />
             </button>
           ))}
         </div>
