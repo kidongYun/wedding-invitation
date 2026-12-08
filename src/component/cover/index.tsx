@@ -22,10 +22,11 @@ export const Cover = () => {
         <br />
         {BRIDE_FULLNAME}
       </div>
-      <div className="date">{WEDDING_DATE.format("YYYY.MM.DD")}</div>
       <div className="info">
         {WEDDING_DATE.format(
-          WEDDING_DATE.minute() === 0 ? "dddd A h시" : "dddd A h시 m분",
+          WEDDING_DATE.minute() === 0
+            ? "YYYY년 M월 D일 dddd A h시"
+            : "YYYY년 M월 D일 dddd A h시 m분",
         )}
         <br />
         {LOCATION}
