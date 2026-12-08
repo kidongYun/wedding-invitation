@@ -29,5 +29,5 @@ GitHub Pages (https://kidongyun.github.io/wedding-invitation/). `.github/workflo
 
 1. 저장소를 공개로 전환합니다.
 2. Settings → Pages → Source를 `GitHub Actions`로 선택합니다.
-3. Settings → Secrets에 `VITE_GROOM_PHONE`, `VITE_BRIDE_PHONE`을 등록합니다.
+3. Settings → Secrets에 `GROOM_PHONE`, `BRIDE_PHONE`을 등록합니다.
 4. Actions에서 워크플로를 직접 실행하거나 `main`에 push합니다.
