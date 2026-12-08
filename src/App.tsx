@@ -1,4 +1,5 @@
 import "./App.scss"
+import { BGEffect } from "./component/bgEffect"
 import { Cover } from "./component/cover"
 import { Invitation } from "./component/invitation"
 import { Calendar } from "./component/calendar"
@@ -19,6 +20,8 @@ import { NavBar } from "./component/navBar"
 function App() {
   return (
     <div className="background">
+      {/* 벚꽃잎이 내리는 배경 효과 */}
+      <BGEffect />
       {/* 상단 바로가기 메뉴 */}
       <NavBar />
       <div className="card-view">
