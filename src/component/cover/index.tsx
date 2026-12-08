@@ -31,7 +31,7 @@ export const Cover = () => {
         {LOCATION}
       </div>
       <img src={COVER_IMAGE} alt="웨딩 사진" />
-      <div className="message">Join us with love.</div>
+      <div className="message">May our days bloom with love.</div>
     </LazyDiv>
   )
 }
