@@ -69,6 +69,10 @@ export const Location = () => {
             <br />
             <b>국회 소통관</b> 검색
           </div>
+          <div />
+          <div className="content">
+            주차는 <b>국회의사당 내</b>에 하시면 됩니다.
+          </div>
         </div>
       </LazyDiv>
     </>

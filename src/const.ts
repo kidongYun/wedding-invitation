@@ -96,10 +96,8 @@ const BRIDE_MOTHER_ACCOUNT: string =
 // 신부 정보 설정
 export const BRIDE_FULLNAME = "최다래"
 export const BRIDE_FIRSTNAME = "다래"
-export const BRIDE_TITLE = "장녀"
-// TODO: 신부측 부모님 성함은 임시 값입니다. 배포 전에 실제 성함으로 바꿔주세요.
-export const BRIDE_FATHER = "최OO"
-export const BRIDE_MOTHER = "이OO"
+export const BRIDE_FATHER = "최시억"
+export const BRIDE_MOTHER = "주선미"
 
 /**
  * 신부측 연락처 및 계좌 정보
@@ -128,7 +126,6 @@ export const BRIDE_INFO = [
 // 신랑 정보 설정
 export const GROOM_FULLNAME = "윤기동"
 export const GROOM_FIRSTNAME = "기동"
-export const GROOM_TITLE = "차남"
 export const GROOM_FATHER = "윤상희"
 export const GROOM_MOTHER = "김성숙"
 
