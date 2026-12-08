@@ -74,12 +74,24 @@ export const NMAP_PLACE_ID = 0
 export const KMAP_PLACE_ID = 17990759
 
 /**
- * 연락처는 저장소에 남기지 않고 환경 변수(.env, GitHub Secrets)에서 가져옵니다.
+ * 연락처와 계좌번호는 저장소에 남기지 않고 환경 변수(.env, GitHub Secrets)에서 가져옵니다.
  * vite.config.ts에서도 이 파일을 읽으므로 `?.`를 유지해야 합니다.
  * 값이 비어 있는 항목은 화면에 표시하지 않습니다.
  */
 const GROOM_PHONE: string = import.meta.env?.VITE_GROOM_PHONE ?? ""
 const BRIDE_PHONE: string = import.meta.env?.VITE_BRIDE_PHONE ?? ""
+
+// 계좌 형식: "은행명 계좌번호" (예: "OO은행 000-000000-00000")
+const GROOM_ACCOUNT: string = import.meta.env?.VITE_GROOM_ACCOUNT ?? ""
+const GROOM_FATHER_ACCOUNT: string =
+  import.meta.env?.VITE_GROOM_FATHER_ACCOUNT ?? ""
+const GROOM_MOTHER_ACCOUNT: string =
+  import.meta.env?.VITE_GROOM_MOTHER_ACCOUNT ?? ""
+const BRIDE_ACCOUNT: string = import.meta.env?.VITE_BRIDE_ACCOUNT ?? ""
+const BRIDE_FATHER_ACCOUNT: string =
+  import.meta.env?.VITE_BRIDE_FATHER_ACCOUNT ?? ""
+const BRIDE_MOTHER_ACCOUNT: string =
+  import.meta.env?.VITE_BRIDE_MOTHER_ACCOUNT ?? ""
 
 // 신부 정보 설정
 export const BRIDE_FULLNAME = "최다래"
@@ -97,10 +109,20 @@ export const BRIDE_INFO = [
     relation: "신부",
     name: BRIDE_FULLNAME,
     phone: BRIDE_PHONE,
-    account: "",
+    account: BRIDE_ACCOUNT,
   },
-  { relation: "신부 아버지", name: BRIDE_FATHER, phone: "", account: "" },
-  { relation: "신부 어머니", name: BRIDE_MOTHER, phone: "", account: "" },
+  {
+    relation: "신부 아버지",
+    name: BRIDE_FATHER,
+    phone: "",
+    account: BRIDE_FATHER_ACCOUNT,
+  },
+  {
+    relation: "신부 어머니",
+    name: BRIDE_MOTHER,
+    phone: "",
+    account: BRIDE_MOTHER_ACCOUNT,
+  },
 ]
 
 // 신랑 정보 설정
@@ -118,10 +140,20 @@ export const GROOM_INFO = [
     relation: "신랑",
     name: GROOM_FULLNAME,
     phone: GROOM_PHONE,
-    account: "",
+    account: GROOM_ACCOUNT,
   },
-  { relation: "신랑 아버지", name: GROOM_FATHER, phone: "", account: "" },
-  { relation: "신랑 어머니", name: GROOM_MOTHER, phone: "", account: "" },
+  {
+    relation: "신랑 아버지",
+    name: GROOM_FATHER,
+    phone: "",
+    account: GROOM_FATHER_ACCOUNT,
+  },
+  {
+    relation: "신랑 어머니",
+    name: GROOM_MOTHER,
+    phone: "",
+    account: GROOM_MOTHER_ACCOUNT,
+  },
 ]
 
 /**
