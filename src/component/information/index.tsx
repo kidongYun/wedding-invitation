@@ -8,7 +8,8 @@ const SIDES = [
   { title: "신부측", people: BRIDE_INFO },
 ]
 
-const HAS_ACCOUNT = SIDES.some(({ people }) =>
+// 계좌가 하나도 없는 쪽은 목록에서 제외합니다.
+const ACCOUNT_SIDES = SIDES.filter(({ people }) =>
   people.some(({ account }) => !!account),
 )
 
@@ -39,7 +40,7 @@ export const Information2 = () => (
     <h2 className="title">마음 전하는 곳</h2>
     <div className="content">축하의 마음을 담아 축의금을 전달해 보세요.</div>
     <div className="break" />
-    {SIDES.map(({ title, people }) => (
+    {ACCOUNT_SIDES.map(({ title, people }) => (
       <Accordion key={title} title={title}>
         {people
           .filter(({ account }) => !!account)
@@ -80,7 +81,7 @@ export const Information = () => {
   return (
     <>
       {/* 등록된 계좌가 있을 때만 표시합니다. */}
-      {HAS_ACCOUNT && (
+      {ACCOUNT_SIDES.length > 0 && (
         <LazyDiv className="card section information" id="account">
           <Information2 />
         </LazyDiv>

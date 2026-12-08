@@ -29,5 +29,5 @@ GitHub Pages (https://kidongyun.github.io/wedding-invitation/). `.github/workflo
 
 1. 저장소를 공개로 전환합니다.
 2. Settings → Pages → Source를 `GitHub Actions`로 선택합니다.
-3. Settings → Secrets에 `GROOM_PHONE`, `BRIDE_PHONE`을 등록합니다.
+3. Settings → Secrets에 `GROOM_PHONE`, `BRIDE_PHONE`과 계좌(`GROOM_ACCOUNT`, `GROOM_FATHER_ACCOUNT`, `GROOM_MOTHER_ACCOUNT`, `BRIDE_ACCOUNT`, `BRIDE_FATHER_ACCOUNT`, `BRIDE_MOTHER_ACCOUNT`)를 등록합니다. 값은 `은행명 계좌번호` 형식이며, 비워두면 표시하지 않습니다.
 4. Actions에서 워크플로를 직접 실행하거나 `main`에 push합니다.

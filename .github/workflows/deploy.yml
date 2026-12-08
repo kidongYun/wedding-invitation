@@ -42,6 +42,12 @@ jobs:
           VITE_KAKAO_SDK_JS_KEY: ${{ secrets.VITE_KAKAO_SDK_JS_KEY }}
           VITE_GROOM_PHONE: ${{ secrets.GROOM_PHONE }}
           VITE_BRIDE_PHONE: ${{ secrets.BRIDE_PHONE }}
+          VITE_GROOM_ACCOUNT: ${{ secrets.GROOM_ACCOUNT }}
+          VITE_GROOM_FATHER_ACCOUNT: ${{ secrets.GROOM_FATHER_ACCOUNT }}
+          VITE_GROOM_MOTHER_ACCOUNT: ${{ secrets.GROOM_MOTHER_ACCOUNT }}
+          VITE_BRIDE_ACCOUNT: ${{ secrets.BRIDE_ACCOUNT }}
+          VITE_BRIDE_FATHER_ACCOUNT: ${{ secrets.BRIDE_FATHER_ACCOUNT }}
+          VITE_BRIDE_MOTHER_ACCOUNT: ${{ secrets.BRIDE_MOTHER_ACCOUNT }}
 
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && !github.event.repository.private
