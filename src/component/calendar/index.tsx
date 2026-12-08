@@ -54,34 +54,37 @@ export const Calendar = () => {
   }, [tsDiff])
 
   return (
-    <LazyDiv className="card calendar">
-      <h2 className="english">The Wedding Day</h2>
-      <div className="break" />
+    <LazyDiv className="card section calendar" id="calendar">
+      <h2 className="title">예식일 안내</h2>
       {/* 예식 일시 표시 */}
       {WEDDING_DATE.format(WEDDING_DATE_FORMAT)}
+      <div className="month">{WEDDING_DATE.format("M")}</div>
+      <div className="month-name">
+        {WEDDING_DATE.locale("en").format("MMM")}
+      </div>
 
       {/* 달력 영역 */}
       <div className="calendar-wrapper">
         <div className="head holiday">
-          <span>Su</span>
+          <span>일</span>
         </div>
         <div className="head">
-          <span>Mo</span>
+          <span>월</span>
         </div>
         <div className="head">
-          <span>Tu</span>
+          <span>화</span>
         </div>
         <div className="head">
-          <span>We</span>
+          <span>수</span>
         </div>
         <div className="head">
-          <span>Th</span>
+          <span>목</span>
         </div>
         <div className="head">
-          <span>Fr</span>
+          <span>금</span>
         </div>
         <div className="head">
-          <span>Sa</span>
+          <span>토</span>
         </div>
 
         {/* 첫 주 빈 공간 채우기 */}
@@ -122,13 +125,13 @@ export const Calendar = () => {
       {/* 카운트다운 영역 */}
       <div className="countdown-wrapper">
         <div className="countdown">
-          <div className="unit">DAY</div>
+          <div className="unit">Days</div>
           <div />
-          <div className="unit">HOUR</div>
+          <div className="unit">Hour</div>
           <div />
-          <div className="unit">MIN</div>
+          <div className="unit">Min</div>
           <div />
-          <div className="unit">SEC</div>
+          <div className="unit">Sec</div>
           <div className="count">{diffs.days}</div>
           <span>:</span>
           <div className="count">{diffs.hours}</div>

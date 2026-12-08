@@ -1,0 +1,76 @@
+.accordion {
+  margin-top: 0.8rem;
+  border: 1px solid var(--light-grey-color);
+  background-color: var(--white-color);
+  text-align: left;
+
+  .accordion-title {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    font-size: 0.93rem;
+
+    .chevron {
+      width: 0.45rem;
+      height: 0.45rem;
+      border-right: 1px solid #888888;
+      border-bottom: 1px solid #888888;
+      transform: rotate(45deg);
+    }
+  }
+
+  &.open .chevron {
+    transform: rotate(225deg);
+  }
+
+  .accordion-body {
+    border-top: 1px solid var(--light-grey-color);
+    padding: 0 1rem;
+  }
+
+  .row {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 0;
+
+    .relation {
+      display: inline-block;
+      min-width: 5.5rem;
+      color: #999999;
+    }
+    .account {
+      margin-top: 0.3rem;
+      user-select: text;
+    }
+    .actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+    .round {
+      width: 2.4rem;
+      height: 2.4rem;
+      border: 1px solid var(--light-grey-color);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      svg {
+        width: 0.9rem;
+        height: 0.9rem;
+        fill: #666666;
+      }
+    }
+    .button {
+      flex-shrink: 0;
+      font-size: 0.8rem;
+    }
+  }
+}

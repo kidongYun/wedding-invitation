@@ -2,7 +2,8 @@ import { Map } from "./map"
 import CarIcon from "../../icons/car-icon.svg?react"
 import BusIcon from "../../icons/bus-icon.svg?react"
 import { LazyDiv } from "../lazyDiv"
-import { LOCATION, LOCATION_ADDRESS } from "../../const"
+import PhoneIcon from "../../icons/phone-flip-icon.svg?react"
+import { LOCATION, LOCATION_ADDRESS, LOCATION_PHONE } from "../../const"
 
 /**
  * 오시는 길 정보를 표시하는 컴포넌트입니다.
@@ -14,11 +15,28 @@ export const Location = () => {
   return (
     <>
       {/* 지도 및 주소 섹션 */}
-      <LazyDiv className="card location">
-        <h2 className="english">Location</h2>
+      <LazyDiv className="card section location" id="location">
+        <h2 className="title">오시는 길</h2>
         <div className="addr">
-          {LOCATION}
-          <div className="detail">{LOCATION_ADDRESS}</div>
+          <div className="place">{LOCATION}</div>
+          <button
+            className="detail"
+            onClick={async () => {
+              try {
+                await navigator.clipboard.writeText(LOCATION_ADDRESS)
+                alert("주소가 복사되었습니다.")
+              } catch {
+                alert("복사에 실패했습니다.")
+              }
+            }}
+          >
+            {LOCATION_ADDRESS} ⧉
+          </button>
+          {LOCATION_PHONE && (
+            <a className="tel" href={`tel:${LOCATION_PHONE}`}>
+              <PhoneIcon /> {LOCATION_PHONE}
+            </a>
+          )}
         </div>
         <Map />
       </LazyDiv>

@@ -1,9 +1,35 @@
 .location {
   .addr {
-    line-height: 2;
-    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+
+    .place {
+      font-size: 1.3rem;
+    }
     .detail {
-      opacity: 0.6;
+      position: relative;
+      z-index: 3;
+      font-size: 0.93rem;
+      color: #999999;
+    }
+    .tel {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 1.5rem;
+      border: 1px solid var(--light-grey-color);
+      border-radius: 2rem;
+      text-decoration: none;
+      svg {
+        width: 0.8rem;
+        height: 0.8rem;
+        fill: #666666;
+      }
     }
   }
 
@@ -67,19 +93,16 @@
 
   .navigation {
     display: flex;
-    padding: 0.7rem;
-    background-color: var(--alt-bg-color);
+    gap: 0.5rem;
+    margin-top: 1rem;
     > button {
-      flex: 1.5;
-      border-right: 1px solid var(--dark-grey-color);
+      flex: 1;
       position: relative;
       z-index: 3;
-      font-size: 0.9rem;
-
-      &:last-child {
-        flex: 1;
-        border-right: none;
-      }
+      padding: 0.8rem 0;
+      border: 1px solid var(--light-grey-color);
+      border-radius: 0.3rem;
+      font-size: 0.85rem;
 
       > img {
         vertical-align: middle;
@@ -107,15 +130,14 @@
       .transportation-icon {
         width: 1.3rem;
         height: 1.3rem;
-        fill: var(--theme-color);
-        opacity: 0.5;
+        fill: #888888;
       }
     }
 
     .heading {
       font-size: 1rem;
       opacity: 0.7;
-      color: var(--theme-color);
+      font-weight: 600;
     }
 
     .content {
