@@ -126,7 +126,7 @@ export const BRIDE_INFO = [
 // 신랑 정보 설정
 export const GROOM_FULLNAME = "윤기동"
 export const GROOM_FIRSTNAME = "기동"
-export const GROOM_FATHER = "윤상희"
+export const GROOM_FATHER = "故 윤상희"
 export const GROOM_MOTHER = "김성숙"
 
 /**
