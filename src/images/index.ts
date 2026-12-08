@@ -18,6 +18,11 @@ import image12 from "./image12.png"
 export const COVER_IMAGE = coverImage
 
 /**
+ * 마지막 인사 이미지
+ */
+export const ENDING_IMAGE = image1
+
+/**
  * 갤러리에 표시될 이미지 목록
  */
 export const GALLERY_IMAGES = [

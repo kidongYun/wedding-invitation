@@ -1,12 +1,20 @@
-.share-button {
-  .ktalk-share {
+.background .card.share-button {
+  display: flex;
+  gap: 0.5rem;
+  padding-top: 0;
+
+  button {
+    flex: 1;
     position: relative;
     z-index: 3;
-    font-size: 0.8rem;
-    display: inline-block;
+    padding: 0.9rem 0;
+    border: 1px solid var(--light-grey-color);
+    font-size: 0.85rem;
+
     img {
-      width: 0.7rem;
-      height: 0.7rem;
+      width: 0.8rem;
+      height: 0.8rem;
+      vertical-align: middle;
     }
   }
 }

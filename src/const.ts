@@ -40,6 +40,11 @@ export const LOCATION = "서울대학교 연구공원 웨딩홀"
 export const LOCATION_ADDRESS = "서울시 관악구 관악로 1, 연구공원 본관 1층"
 
 /**
+ * 예식장 전화번호 (빈 문자열이면 전화 버튼을 숨깁니다)
+ */
+export const LOCATION_PHONE = "02-000-0000"
+
+/**
  * 카카오톡 공유 시 사용할 위치 정보 주소
  * 필요에 따라 LOCATION과 다르게 설정할 수 있습니다.
  */
