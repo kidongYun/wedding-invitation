@@ -1,4 +1,4 @@
-import { BRIDE_INFO, GROOM_INFO } from "../../const"
+import { BRIDE_INFO, GROOM_INFO, MEAL_INFO } from "../../const"
 import { STATIC_ONLY } from "../../env"
 import { Accordion } from "../accordion"
 import { Button } from "../button"
@@ -10,6 +10,10 @@ const SIDES = [
   { title: "신부측", people: BRIDE_INFO },
 ]
 
+const HAS_ACCOUNT = SIDES.some(({ people }) =>
+  people.some(({ account }) => !!account),
+)
+
 /**
  * 식사 정보 안내 컴포넌트입니다.
  */
@@ -19,9 +23,9 @@ export const Information1 = () => {
       <h2 className="title">식사 안내</h2>
       <div className="info-card">
         <div className="content">
-          식사시간: 12시 30분 ~ 14시 30분
-          <br />
-          장소: 지하 1층 연회장
+          {MEAL_INFO.map((line) => (
+            <div key={line}>{line}</div>
+          ))}
         </div>
       </div>
     </>
@@ -72,15 +76,24 @@ export const Information2 = () => (
  *
  * @returns {JSX.Element} 정보 안내 섹션
  */
-export const Information = () => (
-  <>
-    <LazyDiv className="card section information" id="account">
-      <Information2 />
-    </LazyDiv>
-    <LazyDiv className="card section information">
-      <Information1 />
-      {/* 정적 모드일 경우 참석 의사 전달 기능을 제외합니다. */}
-      {!STATIC_ONLY && <AttendanceInfo />}
-    </LazyDiv>
-  </>
-)
+export const Information = () => {
+  const hasMeal = MEAL_INFO.length > 0
+
+  return (
+    <>
+      {/* 등록된 계좌가 있을 때만 표시합니다. */}
+      {HAS_ACCOUNT && (
+        <LazyDiv className="card section information" id="account">
+          <Information2 />
+        </LazyDiv>
+      )}
+      {(hasMeal || !STATIC_ONLY) && (
+        <LazyDiv className="card section information">
+          {hasMeal && <Information1 />}
+          {/* 정적 모드일 경우 참석 의사 전달 기능을 제외합니다. */}
+          {!STATIC_ONLY && <AttendanceInfo />}
+        </LazyDiv>
+      )}
+    </>
+  )
+}
