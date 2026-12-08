@@ -11,11 +11,23 @@ import { LazyDiv } from "../lazyDiv"
 /**
  * 혼주와 자녀 이름 한 줄입니다. 혼주 성함이 없으면 이름만 표시합니다.
  */
-const Family = ({ parents, name }: { parents: string[]; name: string }) => {
+const Family = ({
+  parents,
+  relation,
+  name,
+}: {
+  parents: string[]
+  relation: "아들" | "딸"
+  name: string
+}) => {
   const names = parents.filter(Boolean).join(" · ")
   return (
     <div className="name">
-      {names && <>{names}&nbsp;&nbsp;</>}
+      {names && (
+        <>
+          {names}의 {relation}&nbsp;&nbsp;
+        </>
+      )}
       {name}
     </div>
   )
@@ -46,9 +58,17 @@ export const Invitation = () => {
       <div className="break" />
 
       {/* 혼주 및 신랑 정보 */}
-      <Family parents={[GROOM_FATHER, GROOM_MOTHER]} name={GROOM_FULLNAME} />
+      <Family
+        parents={[GROOM_FATHER, GROOM_MOTHER]}
+        relation="아들"
+        name={GROOM_FULLNAME}
+      />
       {/* 혼주 및 신부 정보 */}
-      <Family parents={[BRIDE_FATHER, BRIDE_MOTHER]} name={BRIDE_FULLNAME} />
+      <Family
+        parents={[BRIDE_FATHER, BRIDE_MOTHER]}
+        relation="딸"
+        name={BRIDE_FULLNAME}
+      />
     </LazyDiv>
   )
 }
