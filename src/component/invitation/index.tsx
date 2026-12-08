@@ -46,15 +46,9 @@ export const Invitation = () => {
       <div className="break" />
 
       {/* 혼주 및 신랑 정보 */}
-      <Family
-        parents={[GROOM_FATHER, GROOM_MOTHER]}
-        name={GROOM_FULLNAME}
-      />
+      <Family parents={[GROOM_FATHER, GROOM_MOTHER]} name={GROOM_FULLNAME} />
       {/* 혼주 및 신부 정보 */}
-      <Family
-        parents={[BRIDE_FATHER, BRIDE_MOTHER]}
-        name={BRIDE_FULLNAME}
-      />
+      <Family parents={[BRIDE_FATHER, BRIDE_MOTHER]} name={BRIDE_FULLNAME} />
     </LazyDiv>
   )
 }
