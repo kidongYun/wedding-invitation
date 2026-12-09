@@ -30,9 +30,7 @@ const NaverMap = () => {
           WEDDING_HALL_POSITION[0],
         ),
         zoom: MAP_ZOOM,
-        ...getMapGestureOptions(
-          window.matchMedia("(pointer: coarse)").matches,
-        ),
+        ...getMapGestureOptions(window.matchMedia("(pointer: coarse)").matches),
       })
 
       // 마커 추가
