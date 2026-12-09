@@ -15,6 +15,6 @@ describe("예식 일시", () => {
 
 describe("오시는 길 지도", () => {
   it("건물 주변이 보이는 확대 수준으로 연다", () => {
-    expect(MAP_ZOOM).toBe(17)
+    expect(MAP_ZOOM).toBe(16)
   })
 })
