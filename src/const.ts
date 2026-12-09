@@ -58,7 +58,14 @@ export const SHARE_ADDRESS_TITLE = LOCATION
 /**
  * 지도 서비스(네이버, 카카오)에 사용할 좌표 [경도, 위도]
  */
-export const WEDDING_HALL_POSITION = [126.9132386, 37.5304606]
+export const WEDDING_HALL_POSITION = [126.912772, 37.53032]
+
+/**
+ * 오시는 길 지도의 처음 확대 수준
+ * 네이버 지도는 숫자가 클수록 확대되며 21이 최대입니다.
+ * 20 이상은 건물 안쪽만 보여, 건물 모양이 보이는 19를 사용합니다.
+ */
+export const MAP_ZOOM = 19
 
 /**
  * 네이버 지도 장소 ID (NMAP_PLACE_ID)
